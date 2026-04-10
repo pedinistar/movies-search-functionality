@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body class="bg-gray-900 text-white p-4 flex justify-center">
+    <div class="border border-2 border-gray-700 rounded-md p-4 w-200">
+      <h1 class="font-bold text-2xl text-center">Movies Corner</h1>
+
+      <div class="flex items-center justify-between mt-4 gap-2">
+        <input
+          type="text"
+          placeholder="Search Movies..."
+          class="border border-gray-700 px-4 py-2 rounded-md w-full"
+          id="userTextInput"
+          onkeyup="searchMovie()"
+        />
+      </div>
+
+      <p id="showResultsText" class="font-bold mt-4 ml-2 hidden">
+        Showing results for "<span></span>"
+      </p>
+
+      <div class="moviesListContainer mt-5 ml-2">
+        <p
+          id="noResultsFound"
+          class="hidden text-center font-bold text-2xl text-gray-400"
+        >
+          No results found. Try again.
+        </p>
+        <ul class="moviesList flex flex-wrap gap-10"></ul>
+      </div>
+    </div>
+  </body>
+  <script src="script.js"></script>
+</html>
